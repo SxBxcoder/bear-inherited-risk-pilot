@@ -1,0 +1,4671 @@
+{
+  "summary": {
+    "thresholds": {
+      "good_score_threshold": 6.0,
+      "weak_score_threshold": 6.0
+    },
+    "ecosystems": {
+      "MAVEN": {
+        "roots_analyzed": 5,
+        "good_roots_count": 2,
+        "good_roots_with_inherited_risk": 1,
+        "good_roots_with_weak_dep": 1,
+        "good_roots_with_osv_dep": 1,
+        "dependencies_total": 65,
+        "scorecard_coverage": {
+          "scored": 38,
+          "no_repo": 20,
+          "no_scorecard": 7
+        },
+        "weak_dependencies": {
+          "total": 14,
+          "direct": 14,
+          "transitive": 0
+        },
+        "vulnerable_dependencies": {
+          "total": 8,
+          "direct": 8,
+          "transitive": 0
+        },
+        "top_failing_checks": [
+          [
+            "CII-Best-Practices",
+            40
+          ],
+          [
+            "SAST",
+            23
+          ],
+          [
+            "Fuzzing",
+            22
+          ],
+          [
+            "Code-Review",
+            21
+          ],
+          [
+            "Token-Permissions",
+            19
+          ],
+          [
+            "Branch-Protection",
+            16
+          ]
+        ]
+      },
+      "NPM": {
+        "roots_analyzed": 5,
+        "good_roots_count": 3,
+        "good_roots_with_inherited_risk": 3,
+        "good_roots_with_weak_dep": 3,
+        "good_roots_with_osv_dep": 2,
+        "dependencies_total": 152,
+        "scorecard_coverage": {
+          "scored": 126,
+          "no_repo": 1,
+          "no_scorecard": 25
+        },
+        "weak_dependencies": {
+          "total": 87,
+          "direct": 32,
+          "transitive": 55
+        },
+        "vulnerable_dependencies": {
+          "total": 5,
+          "direct": 4,
+          "transitive": 1
+        },
+        "top_failing_checks": [
+          [
+            "CII-Best-Practices",
+            128
+          ],
+          [
+            "Fuzzing",
+            128
+          ],
+          [
+            "Branch-Protection",
+            95
+          ],
+          [
+            "Code-Review",
+            95
+          ],
+          [
+            "Maintained",
+            91
+          ],
+          [
+            "SAST",
+            89
+          ]
+        ]
+      },
+      "PYPI": {
+        "roots_analyzed": 5,
+        "good_roots_count": 5,
+        "good_roots_with_inherited_risk": 3,
+        "good_roots_with_weak_dep": 3,
+        "good_roots_with_osv_dep": 0,
+        "dependencies_total": 36,
+        "scorecard_coverage": {
+          "scored": 25,
+          "no_repo": 0,
+          "no_scorecard": 11
+        },
+        "weak_dependencies": {
+          "total": 9,
+          "direct": 5,
+          "transitive": 4
+        },
+        "vulnerable_dependencies": {
+          "total": 0,
+          "direct": 0,
+          "transitive": 0
+        },
+        "top_failing_checks": [
+          [
+            "CII-Best-Practices",
+            26
+          ],
+          [
+            "Pinned-Dependencies",
+            16
+          ],
+          [
+            "Code-Review",
+            15
+          ],
+          [
+            "Token-Permissions",
+            15
+          ],
+          [
+            "SAST",
+            14
+          ],
+          [
+            "Branch-Protection",
+            13
+          ]
+        ]
+      }
+    },
+    "shared_weak_points": [
+      {
+        "system": "NPM",
+        "name": "debug",
+        "dependent_root_count": 5,
+        "dependent_roots": [
+          "NPM:express",
+          "NPM:mocha",
+          "NPM:nodemon",
+          "NPM:socket.io",
+          "NPM:supertest"
+        ],
+        "weak_scorecard_versions": [
+          "4.4.3"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "ms",
+        "dependent_root_count": 5,
+        "dependent_roots": [
+          "NPM:express",
+          "NPM:mocha",
+          "NPM:nodemon",
+          "NPM:socket.io",
+          "NPM:supertest"
+        ],
+        "weak_scorecard_versions": [
+          "2.1.3"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "MAVEN",
+        "name": "at.yawk.lz4:lz4-java",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "MAVEN:org.apache.kafka:kafka-clients",
+          "MAVEN:org.apache.spark:spark-core_2.13"
+        ],
+        "weak_scorecard_versions": [],
+        "vulnerable_versions": {
+          "1.11.2": [
+            "GHSA-343h-94h5-c4wr",
+            "GHSA-gm45-99xc-r7wv",
+            "GHSA-mcr4-qmvw-px4g"
+          ],
+          "1.11.0": [
+            "GHSA-343h-94h5-c4wr",
+            "GHSA-4v53-57pg-c464",
+            "GHSA-6cx8-rjf8-pr8g",
+            "GHSA-gm45-99xc-r7wv",
+            "GHSA-mcr4-qmvw-px4g",
+            "GHSA-xx22-p4ch-683r"
+          ]
+        }
+      },
+      {
+        "system": "NPM",
+        "name": "balanced-match",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:mocha",
+          "NPM:nodemon"
+        ],
+        "weak_scorecard_versions": [
+          "4.0.4"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "chokidar",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:mocha",
+          "NPM:nodemon"
+        ],
+        "weak_scorecard_versions": [
+          "3.6.0",
+          "5.0.0"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "cookie-signature",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:express",
+          "NPM:supertest"
+        ],
+        "weak_scorecard_versions": [
+          "1.2.2"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "has-flag",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:mocha",
+          "NPM:nodemon"
+        ],
+        "weak_scorecard_versions": [
+          "3.0.0",
+          "4.0.0"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "minimatch",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:mocha",
+          "NPM:nodemon"
+        ],
+        "weak_scorecard_versions": [],
+        "vulnerable_versions": {
+          "10.2.6": [
+            "GHSA-c859-jr93-m5j4",
+            "GHSA-g3hv-75wg-m249"
+          ]
+        }
+      },
+      {
+        "system": "NPM",
+        "name": "once",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:express",
+          "NPM:supertest"
+        ],
+        "weak_scorecard_versions": [
+          "1.4.0"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "qs",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:express",
+          "NPM:supertest"
+        ],
+        "weak_scorecard_versions": [
+          "6.17.1"
+        ],
+        "vulnerable_versions": {}
+      },
+      {
+        "system": "NPM",
+        "name": "supports-color",
+        "dependent_root_count": 2,
+        "dependent_roots": [
+          "NPM:mocha",
+          "NPM:nodemon"
+        ],
+        "weak_scorecard_versions": [
+          "5.5.0",
+          "8.1.1"
+        ],
+        "vulnerable_versions": {}
+      }
+    ]
+  },
+  "roots": [
+    {
+      "system": "PYPI",
+      "name": "requests",
+      "version": "2.34.2",
+      "source_repo": "github.com/psf/requests",
+      "scorecard_status": "scored",
+      "scorecard_score": 7.7,
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Maintained",
+        "Signed-Releases"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "PYPI",
+          "name": "certifi",
+          "version": "2026.10.23",
+          "depth": 1,
+          "source_repo": "github.com/certifi/python-certifi",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "charset-normalizer",
+          "version": "3.5.2",
+          "depth": 1,
+          "source_repo": "github.com/jawah/charset_normalizer",
+          "scorecard_status": "scored",
+          "scorecard_score": 9.0,
+          "failing_checks": [
+            "Code-Review"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "idna",
+          "version": "3.20.0",
+          "depth": 1,
+          "source_repo": "github.com/kjd/idna",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "urllib3",
+          "version": "2.8.0",
+          "depth": 1,
+          "source_repo": "github.com/urllib3/urllib3",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.7,
+          "failing_checks": [
+            "Signed-Releases"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "PYPI",
+      "name": "flask",
+      "version": "3.1.3",
+      "source_repo": "github.com/pallets/flask",
+      "scorecard_status": "scored",
+      "scorecard_score": 7.1,
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Code-Review",
+        "SAST"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "PYPI",
+          "name": "blinker",
+          "version": "1.9.0",
+          "depth": 1,
+          "source_repo": "github.com/pallets-eco/blinker",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "click",
+          "version": "8.5.1",
+          "depth": 1,
+          "source_repo": "github.com/pallets/click",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "itsdangerous",
+          "version": "2.2.0",
+          "depth": 1,
+          "source_repo": "github.com/pallets/itsdangerous",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Maintained",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "jinja2",
+          "version": "3.1.6",
+          "depth": 1,
+          "source_repo": "github.com/pallets/jinja",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "markupsafe",
+          "version": "3.0.4",
+          "depth": 1,
+          "source_repo": "github.com/pallets/markupsafe",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "werkzeug",
+          "version": "3.1.9",
+          "depth": 1,
+          "source_repo": "github.com/pallets/werkzeug",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "PYPI",
+      "name": "pytest",
+      "version": "9.2.0",
+      "source_repo": "github.com/pytest-dev/pytest",
+      "scorecard_status": "scored",
+      "scorecard_score": 7.9,
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Fuzzing",
+        "SAST"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "PYPI",
+          "name": "iniconfig",
+          "version": "2.3.1",
+          "depth": 1,
+          "source_repo": "github.com/pytest-dev/iniconfig",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "packaging",
+          "version": "26.3.0",
+          "depth": 1,
+          "source_repo": "github.com/pypa/packaging",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.8,
+          "failing_checks": [
+            "Binary-Artifacts",
+            "CII-Best-Practices"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "pluggy",
+          "version": "1.7.0",
+          "depth": 1,
+          "source_repo": "github.com/pytest-dev/pluggy",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "pygments",
+          "version": "2.21.0",
+          "depth": 1,
+          "source_repo": "github.com/pygments/pygments",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "PYPI",
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "source_repo": "github.com/aio-libs/aiohttp",
+      "scorecard_status": "scored",
+      "scorecard_score": 6.7,
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Code-Review",
+        "Pinned-Dependencies",
+        "Token-Permissions"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "PYPI",
+          "name": "aiohappyeyeballs",
+          "version": "2.7.1",
+          "depth": 1,
+          "source_repo": "github.com/aio-libs/aiohappyeyeballs",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "aiosignal",
+          "version": "1.4.0",
+          "depth": 1,
+          "source_repo": "github.com/aio-libs/aiosignal",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Signed-Releases",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "attrs",
+          "version": "26.1.0",
+          "depth": 1,
+          "source_repo": "github.com/python-attrs/attrs",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.4,
+          "failing_checks": [
+            "Code-Review",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "frozenlist",
+          "version": "1.8.0",
+          "depth": 1,
+          "source_repo": "github.com/aio-libs/frozenlist",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "multidict",
+          "version": "7.2.1",
+          "depth": 1,
+          "source_repo": "github.com/aio-libs/multidict",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "propcache",
+          "version": "0.5.4",
+          "depth": 1,
+          "source_repo": "github.com/aio-libs/propcache",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "yarl",
+          "version": "1.25.1",
+          "depth": 1,
+          "source_repo": "github.com/aio-libs/yarl",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Pinned-Dependencies",
+            "Signed-Releases",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "idna",
+          "version": "3.20.0",
+          "depth": 2,
+          "source_repo": "github.com/kjd/idna",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "PYPI",
+      "name": "celery",
+      "version": "5.7.0",
+      "source_repo": "github.com/celery/celery",
+      "scorecard_status": "scored",
+      "scorecard_score": 7.1,
+      "failing_checks": [
+        "Fuzzing",
+        "Pinned-Dependencies",
+        "Token-Permissions"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "PYPI",
+          "name": "billiard",
+          "version": "4.3.2",
+          "depth": 1,
+          "source_repo": "github.com/celery/billiard",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.5,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "click",
+          "version": "8.5.1",
+          "depth": 1,
+          "source_repo": "github.com/pallets/click",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "click-didyoumean",
+          "version": "0.3.1",
+          "depth": 1,
+          "source_repo": "github.com/click-contrib/click-didyoumean",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "click-plugins",
+          "version": "1.1.1.2",
+          "depth": 1,
+          "source_repo": "github.com/click-contrib/click-plugins",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.2,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy",
+            "Signed-Releases"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "click-repl",
+          "version": "0.4.1",
+          "depth": 1,
+          "source_repo": "github.com/click-contrib/click-repl",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "kombu",
+          "version": "5.7.0",
+          "depth": 1,
+          "source_repo": "github.com/celery/kombu",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "python-dateutil",
+          "version": "2.9.0.post0",
+          "depth": 1,
+          "source_repo": "github.com/dateutil/dateutil",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST",
+            "Security-Policy",
+            "Signed-Releases"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "tzlocal",
+          "version": "5.4.5",
+          "depth": 1,
+          "source_repo": "github.com/regebro/tzlocal",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "vine",
+          "version": "5.1.0",
+          "depth": 1,
+          "source_repo": "github.com/celery/vine",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.9,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "amqp",
+          "version": "5.4.2",
+          "depth": 2,
+          "source_repo": "github.com/celery/py-amqp",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.8,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "prompt-toolkit",
+          "version": "3.0.53",
+          "depth": 2,
+          "source_repo": "github.com/prompt-toolkit/python-prompt-toolkit",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "six",
+          "version": "1.17.0",
+          "depth": 2,
+          "source_repo": "github.com/benjaminp/six",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "typing-extensions",
+          "version": "4.16.0",
+          "depth": 2,
+          "source_repo": "github.com/python/typing_extensions",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "PYPI",
+          "name": "wcwidth",
+          "version": "0.9.4",
+          "depth": 3,
+          "source_repo": "github.com/jquast/wcwidth",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.2,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "NPM",
+      "name": "express",
+      "version": "5.3.0",
+      "source_repo": "github.com/expressjs/express",
+      "scorecard_status": "scored",
+      "scorecard_score": 8.9,
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Fuzzing"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "NPM",
+          "name": "accepts",
+          "version": "2.0.0",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/accepts",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "body-parser",
+          "version": "2.4.0",
+          "depth": 1,
+          "source_repo": "github.com/expressjs/body-parser",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "content-disposition",
+          "version": "2.0.1",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/content-disposition",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.4,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "content-type",
+          "version": "2.1.0",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/content-type",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "cookie",
+          "version": "0.7.2",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/cookie",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.9,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "cookie-signature",
+          "version": "1.2.2",
+          "depth": 1,
+          "source_repo": "github.com/visionmedia/node-cookie-signature",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "debug",
+          "version": "4.4.3",
+          "depth": 1,
+          "source_repo": "github.com/debug-js/debug",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "depd",
+          "version": "2.0.0",
+          "depth": 1,
+          "source_repo": "github.com/dougwilson/nodejs-depd",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "encodeurl",
+          "version": "2.0.1",
+          "depth": 1,
+          "source_repo": "github.com/pillarjs/encodeurl",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "escape-html",
+          "version": "1.0.3",
+          "depth": 1,
+          "source_repo": "github.com/component/escape-html",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "etag",
+          "version": "1.8.1",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/etag",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "finalhandler",
+          "version": "2.1.1",
+          "depth": 1,
+          "source_repo": "github.com/pillarjs/finalhandler",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "fresh",
+          "version": "2.0.0",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/fresh",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "http-errors",
+          "version": "2.0.1",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/http-errors",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "merge-descriptors",
+          "version": "2.0.0",
+          "depth": 1,
+          "source_repo": "github.com/sindresorhus/merge-descriptors",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "mime-types",
+          "version": "3.0.2",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/mime-types",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "on-finished",
+          "version": "2.4.2",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/on-finished",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "once",
+          "version": "1.4.0",
+          "depth": 1,
+          "source_repo": "github.com/isaacs/once",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "parseurl",
+          "version": "1.3.3",
+          "depth": 1,
+          "source_repo": "github.com/pillarjs/parseurl",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "proxy-addr",
+          "version": "2.0.8",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/proxy-addr",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "qs",
+          "version": "6.17.1",
+          "depth": 1,
+          "source_repo": "github.com/ljharb/qs",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.8,
+          "failing_checks": [
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "range-parser",
+          "version": "1.3.0",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/range-parser",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "router",
+          "version": "2.2.0",
+          "depth": 1,
+          "source_repo": "github.com/pillarjs/router",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "send",
+          "version": "1.2.1",
+          "depth": 1,
+          "source_repo": "github.com/pillarjs/send",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "serve-static",
+          "version": "2.2.1",
+          "depth": 1,
+          "source_repo": "github.com/expressjs/serve-static",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "statuses",
+          "version": "2.0.2",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/statuses",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "type-is",
+          "version": "2.1.0",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/type-is",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "vary",
+          "version": "1.1.2",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/vary",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "bytes",
+          "version": "3.1.2",
+          "depth": 2,
+          "source_repo": "github.com/visionmedia/bytes.js",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ee-first",
+          "version": "1.1.1",
+          "depth": 2,
+          "source_repo": "github.com/jonathanong/ee-first",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "es-define-property",
+          "version": "1.0.1",
+          "depth": 2,
+          "source_repo": "github.com/ljharb/es-define-property",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "forwarded",
+          "version": "0.2.0",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/forwarded",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "iconv-lite",
+          "version": "0.7.3",
+          "depth": 2,
+          "source_repo": "github.com/pillarjs/iconv-lite",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "inherits",
+          "version": "2.0.4",
+          "depth": 2,
+          "source_repo": "github.com/isaacs/inherits",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ipaddr.js",
+          "version": "1.9.1",
+          "depth": 2,
+          "source_repo": "github.com/whitequark/ipaddr.js",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "is-promise",
+          "version": "4.0.0",
+          "depth": 2,
+          "source_repo": "github.com/then/is-promise",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "media-typer",
+          "version": "1.1.1",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/media-typer",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "mime-db",
+          "version": "1.54.0",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/mime-db",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ms",
+          "version": "2.1.3",
+          "depth": 2,
+          "source_repo": "github.com/vercel/ms",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "negotiator",
+          "version": "1.1.0",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/negotiator",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "NPM",
+      "name": "mocha",
+      "version": "12.0.3",
+      "source_repo": "github.com/mochajs/mocha",
+      "scorecard_status": "scored",
+      "scorecard_score": 6.2,
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Fuzzing",
+        "Pinned-Dependencies",
+        "Token-Permissions"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "NPM",
+          "name": "browser-stdout",
+          "version": "1.3.1",
+          "depth": 1,
+          "source_repo": "github.com/kumavis/browser-stdout",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "chokidar",
+          "version": "5.0.0",
+          "depth": 1,
+          "source_repo": "github.com/paulmillr/chokidar",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "debug",
+          "version": "4.4.3",
+          "depth": 1,
+          "source_repo": "github.com/debug-js/debug",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "diff",
+          "version": "9.0.0",
+          "depth": 1,
+          "source_repo": "github.com/kpdecker/jsdiff",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "find-up-simple",
+          "version": "1.0.1",
+          "depth": 1,
+          "source_repo": "github.com/sindresorhus/find-up-simple",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "glob",
+          "version": "13.0.7",
+          "depth": 1,
+          "source_repo": "github.com/isaacs/node-glob",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": [
+            "GHSA-c6wh-w8c3-cv3g",
+            "GHSA-qxr8-q827-836c"
+          ]
+        },
+        {
+          "system": "NPM",
+          "name": "is-path-inside",
+          "version": "4.0.0",
+          "depth": 1,
+          "source_repo": "github.com/sindresorhus/is-path-inside",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "is-unicode-supported",
+          "version": "0.1.0",
+          "depth": 1,
+          "source_repo": "github.com/sindresorhus/is-unicode-supported",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "js-yaml",
+          "version": "5.5.0",
+          "depth": 1,
+          "source_repo": "github.com/nodeca/js-yaml",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "minimatch",
+          "version": "10.2.6",
+          "depth": 1,
+          "source_repo": "github.com/isaacs/minimatch",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": [
+            "GHSA-c859-jr93-m5j4",
+            "GHSA-g3hv-75wg-m249"
+          ]
+        },
+        {
+          "system": "NPM",
+          "name": "ms",
+          "version": "2.1.3",
+          "depth": 1,
+          "source_repo": "github.com/vercel/ms",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "picocolors",
+          "version": "1.1.1",
+          "depth": 1,
+          "source_repo": "github.com/alexeyraspopov/picocolors",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "serialize-javascript",
+          "version": "7.1.4",
+          "depth": 1,
+          "source_repo": "github.com/yahoo/serialize-javascript",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "strip-json-comments",
+          "version": "5.0.3",
+          "depth": 1,
+          "source_repo": "github.com/sindresorhus/strip-json-comments",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "supports-color",
+          "version": "8.1.1",
+          "depth": 1,
+          "source_repo": "github.com/chalk/supports-color",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "workerpool",
+          "version": "10.0.3",
+          "depth": 1,
+          "source_repo": "github.com/josdejong/workerpool",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.3,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "argparse",
+          "version": "3.0.4",
+          "depth": 2,
+          "source_repo": "github.com/nodeca/argparse",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "brace-expansion",
+          "version": "5.0.12",
+          "depth": 2,
+          "source_repo": "github.com/juliangruber/brace-expansion",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "has-flag",
+          "version": "4.0.0",
+          "depth": 2,
+          "source_repo": "github.com/sindresorhus/has-flag",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "minipass",
+          "version": "7.1.3",
+          "depth": 2,
+          "source_repo": "github.com/isaacs/minipass",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "path-scurry",
+          "version": "2.0.2",
+          "depth": 2,
+          "source_repo": "github.com/isaacs/path-scurry",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "readdirp",
+          "version": "5.1.1",
+          "depth": 2,
+          "source_repo": "github.com/paulmillr/readdirp",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "balanced-match",
+          "version": "4.0.4",
+          "depth": 3,
+          "source_repo": "github.com/juliangruber/balanced-match",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "lru-cache",
+          "version": "11.5.3",
+          "depth": 3,
+          "source_repo": "github.com/isaacs/node-lru-cache",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.0,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "NPM",
+      "name": "nodemon",
+      "version": "3.1.14",
+      "source_repo": "github.com/remy/nodemon",
+      "scorecard_status": "scored",
+      "scorecard_score": 4.0,
+      "failing_checks": [
+        "Branch-Protection",
+        "CII-Best-Practices",
+        "Code-Review",
+        "Fuzzing",
+        "Pinned-Dependencies",
+        "SAST",
+        "Security-Policy",
+        "Token-Permissions"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "NPM",
+          "name": "chokidar",
+          "version": "3.6.0",
+          "depth": 1,
+          "source_repo": "github.com/paulmillr/chokidar",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "debug",
+          "version": "4.4.3",
+          "depth": 1,
+          "source_repo": "github.com/debug-js/debug",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ignore-by-default",
+          "version": "1.0.1",
+          "depth": 1,
+          "source_repo": "github.com/novemberborn/ignore-by-default",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "minimatch",
+          "version": "10.2.6",
+          "depth": 1,
+          "source_repo": "github.com/isaacs/minimatch",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": [
+            "GHSA-c859-jr93-m5j4",
+            "GHSA-g3hv-75wg-m249"
+          ]
+        },
+        {
+          "system": "NPM",
+          "name": "pstree.remy",
+          "version": "1.1.8",
+          "depth": 1,
+          "source_repo": "github.com/remy/pstree",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "semver",
+          "version": "7.8.6",
+          "depth": 1,
+          "source_repo": "github.com/npm/node-semver",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "simple-update-notifier",
+          "version": "2.0.0",
+          "depth": 1,
+          "source_repo": "github.com/alexbrazier/simple-update-notifier",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "supports-color",
+          "version": "5.5.0",
+          "depth": 1,
+          "source_repo": "github.com/chalk/supports-color",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "touch",
+          "version": "3.1.1",
+          "depth": 1,
+          "source_repo": "github.com/isaacs/node-touch",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "undefsafe",
+          "version": "2.0.5",
+          "depth": 1,
+          "source_repo": "github.com/remy/undefsafe",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "anymatch",
+          "version": "3.1.3",
+          "depth": 2,
+          "source_repo": "github.com/micromatch/anymatch",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "brace-expansion",
+          "version": "5.0.12",
+          "depth": 2,
+          "source_repo": "github.com/juliangruber/brace-expansion",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "braces",
+          "version": "3.0.3",
+          "depth": 2,
+          "source_repo": "github.com/micromatch/braces",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "fsevents",
+          "version": "2.3.3",
+          "depth": 2,
+          "source_repo": "github.com/fsevents/fsevents",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "glob-parent",
+          "version": "5.1.2",
+          "depth": 2,
+          "source_repo": "github.com/gulpjs/glob-parent",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "has-flag",
+          "version": "3.0.0",
+          "depth": 2,
+          "source_repo": "github.com/sindresorhus/has-flag",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "is-binary-path",
+          "version": "2.1.0",
+          "depth": 2,
+          "source_repo": "github.com/sindresorhus/is-binary-path",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "is-glob",
+          "version": "4.0.3",
+          "depth": 2,
+          "source_repo": "github.com/micromatch/is-glob",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ms",
+          "version": "2.1.3",
+          "depth": 2,
+          "source_repo": "github.com/vercel/ms",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "normalize-path",
+          "version": "3.0.0",
+          "depth": 2,
+          "source_repo": "github.com/jonschlinkert/normalize-path",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "readdirp",
+          "version": "3.6.0",
+          "depth": 2,
+          "source_repo": "github.com/paulmillr/readdirp",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "balanced-match",
+          "version": "4.0.4",
+          "depth": 3,
+          "source_repo": "github.com/juliangruber/balanced-match",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "binary-extensions",
+          "version": "2.3.0",
+          "depth": 3,
+          "source_repo": "github.com/sindresorhus/binary-extensions",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "fill-range",
+          "version": "7.1.1",
+          "depth": 3,
+          "source_repo": "github.com/jonschlinkert/fill-range",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "is-extglob",
+          "version": "2.1.1",
+          "depth": 3,
+          "source_repo": "github.com/jonschlinkert/is-extglob",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "picomatch",
+          "version": "2.3.2",
+          "depth": 3,
+          "source_repo": "github.com/micromatch/picomatch",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "to-regex-range",
+          "version": "5.0.1",
+          "depth": 4,
+          "source_repo": "github.com/micromatch/to-regex-range",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "is-number",
+          "version": "7.0.0",
+          "depth": 5,
+          "source_repo": "github.com/jonschlinkert/is-number",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "NPM",
+      "name": "supertest",
+      "version": "7.3.2",
+      "source_repo": "github.com/ladjs/supertest",
+      "scorecard_status": "no_scorecard",
+      "scorecard_score": null,
+      "failing_checks": [],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "NPM",
+          "name": "cookie-signature",
+          "version": "1.2.2",
+          "depth": 1,
+          "source_repo": "github.com/visionmedia/node-cookie-signature",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "methods",
+          "version": "1.1.2",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/methods",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "superagent",
+          "version": "10.4.2",
+          "depth": 1,
+          "source_repo": "github.com/ladjs/superagent",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "component-emitter",
+          "version": "1.3.1",
+          "depth": 2,
+          "source_repo": "github.com/sindresorhus/component-emitter",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "cookiejar",
+          "version": "2.1.4",
+          "depth": 2,
+          "source_repo": "github.com/bmeck/node-cookiejar",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "debug",
+          "version": "4.4.3",
+          "depth": 2,
+          "source_repo": "github.com/debug-js/debug",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "fast-safe-stringify",
+          "version": "2.1.1",
+          "depth": 2,
+          "source_repo": "github.com/davidmarkclements/fast-safe-stringify",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "form-data",
+          "version": "4.0.6",
+          "depth": 2,
+          "source_repo": "github.com/form-data/form-data",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.2,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "formidable",
+          "version": "3.5.4",
+          "depth": 2,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "mime",
+          "version": "2.6.0",
+          "depth": 2,
+          "source_repo": "github.com/broofa/mime",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.3,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "qs",
+          "version": "6.17.1",
+          "depth": 2,
+          "source_repo": "github.com/ljharb/qs",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.8,
+          "failing_checks": [
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "@paralleldrive/cuid2",
+          "version": "2.3.1",
+          "depth": 3,
+          "source_repo": "github.com/ericelliott/cuid2",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "asynckit",
+          "version": "0.4.0",
+          "depth": 3,
+          "source_repo": "github.com/alexindigo/asynckit",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "combined-stream",
+          "version": "1.0.8",
+          "depth": 3,
+          "source_repo": "github.com/felixge/node-combined-stream",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.1,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "dezalgo",
+          "version": "1.0.4",
+          "depth": 3,
+          "source_repo": "github.com/npm/dezalgo",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "es-define-property",
+          "version": "1.0.1",
+          "depth": 3,
+          "source_repo": "github.com/ljharb/es-define-property",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "es-set-tostringtag",
+          "version": "2.1.0",
+          "depth": 3,
+          "source_repo": "github.com/es-shims/es-set-tostringtag",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "hasown",
+          "version": "2.0.4",
+          "depth": 3,
+          "source_repo": "github.com/inspect-js/hasown",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "mime-types",
+          "version": "2.1.35",
+          "depth": 3,
+          "source_repo": "github.com/jshttp/mime-types",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ms",
+          "version": "2.1.3",
+          "depth": 3,
+          "source_repo": "github.com/vercel/ms",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "once",
+          "version": "1.4.0",
+          "depth": 3,
+          "source_repo": "github.com/isaacs/once",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "side-channel",
+          "version": "1.1.1",
+          "depth": 3,
+          "source_repo": "github.com/ljharb/side-channel",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.8,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "@noble/hashes",
+          "version": "1.8.0",
+          "depth": 4,
+          "source_repo": "github.com/paulmillr/noble-hashes",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "asap",
+          "version": "2.0.6",
+          "depth": 4,
+          "source_repo": "github.com/kriskowal/asap",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.5,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "delayed-stream",
+          "version": "1.0.0",
+          "depth": 4,
+          "source_repo": "github.com/felixge/node-delayed-stream",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "es-errors",
+          "version": "1.3.0",
+          "depth": 4,
+          "source_repo": "github.com/ljharb/es-errors",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "function-bind",
+          "version": "1.1.2",
+          "depth": 4,
+          "source_repo": "github.com/raynos/function-bind",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "get-intrinsic",
+          "version": "1.3.1",
+          "depth": 4,
+          "source_repo": "github.com/ljharb/get-intrinsic",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.8,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "has-tostringtag",
+          "version": "1.0.2",
+          "depth": 4,
+          "source_repo": "github.com/inspect-js/has-tostringtag",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.8,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "mime-db",
+          "version": "1.52.0",
+          "depth": 4,
+          "source_repo": "github.com/jshttp/mime-db",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "object-inspect",
+          "version": "1.13.4",
+          "depth": 4,
+          "source_repo": "github.com/inspect-js/object-inspect",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "side-channel-list",
+          "version": "1.0.1",
+          "depth": 4,
+          "source_repo": "github.com/ljharb/side-channel-list",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "side-channel-map",
+          "version": "1.0.1",
+          "depth": 4,
+          "source_repo": "github.com/ljharb/side-channel-map",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "side-channel-weakmap",
+          "version": "1.0.2",
+          "depth": 4,
+          "source_repo": "github.com/ljharb/side-channel-weakmap",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "wrappy",
+          "version": "1.0.2",
+          "depth": 4,
+          "source_repo": "github.com/npm/wrappy",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "async-function",
+          "version": "1.0.0",
+          "depth": 5,
+          "source_repo": "github.com/ljharb/async-function",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "async-generator-function",
+          "version": "1.0.0",
+          "depth": 5,
+          "source_repo": "github.com/ljharb/async-generator-function",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "call-bind-apply-helpers",
+          "version": "1.0.2",
+          "depth": 5,
+          "source_repo": "github.com/ljharb/call-bind-apply-helpers",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "call-bound",
+          "version": "1.0.4",
+          "depth": 5,
+          "source_repo": "github.com/ljharb/call-bound",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "es-object-atoms",
+          "version": "1.1.2",
+          "depth": 5,
+          "source_repo": "github.com/ljharb/es-object-atoms",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "NPM",
+      "name": "socket.io",
+      "version": "4.8.4",
+      "source_repo": "github.com/socketio/socket.io",
+      "scorecard_status": "scored",
+      "scorecard_score": 6.5,
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Code-Review",
+        "Fuzzing",
+        "Pinned-Dependencies",
+        "SAST"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "NPM",
+          "name": "accepts",
+          "version": "1.3.8",
+          "depth": 1,
+          "source_repo": "github.com/jshttp/accepts",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.7,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "cors",
+          "version": "2.8.6",
+          "depth": 1,
+          "source_repo": "github.com/expressjs/cors",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "debug",
+          "version": "4.4.3",
+          "depth": 1,
+          "source_repo": "github.com/debug-js/debug",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.8,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "engine.io",
+          "version": "6.6.11",
+          "depth": 1,
+          "source_repo": "github.com/socketio/socket.io",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.5,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": [
+            "GHSA-c8pq-854x-25q2",
+            "GHSA-v775-f652-7rv6"
+          ]
+        },
+        {
+          "system": "NPM",
+          "name": "socket.io-adapter",
+          "version": "2.5.8",
+          "depth": 1,
+          "source_repo": "github.com/socketio/socket.io",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.5,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "socket.io-parser",
+          "version": "4.2.7",
+          "depth": 1,
+          "source_repo": "github.com/socketio/socket.io",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.5,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "@socket.io/component-emitter",
+          "version": "3.1.2",
+          "depth": 2,
+          "source_repo": "github.com/socketio/emitter",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "@types/cors",
+          "version": "2.8.19",
+          "depth": 2,
+          "source_repo": "github.com/definitelytyped/definitelytyped",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "@types/node",
+          "version": "26.6.6",
+          "depth": 2,
+          "source_repo": "github.com/definitelytyped/definitelytyped",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "@types/ws",
+          "version": "8.18.2",
+          "depth": 2,
+          "source_repo": "github.com/definitelytyped/definitelytyped",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "cookie",
+          "version": "0.7.2",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/cookie",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.9,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "engine.io-parser",
+          "version": "5.2.3",
+          "depth": 2,
+          "source_repo": "github.com/socketio/socket.io",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.5,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "mime-types",
+          "version": "2.1.35",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/mime-types",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ms",
+          "version": "2.1.3",
+          "depth": 2,
+          "source_repo": "github.com/vercel/ms",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.0,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "negotiator",
+          "version": "0.6.3",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/negotiator",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "object-assign",
+          "version": "4.1.1",
+          "depth": 2,
+          "source_repo": "github.com/sindresorhus/object-assign",
+          "scorecard_status": "scored",
+          "scorecard_score": 3.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "vary",
+          "version": "1.1.2",
+          "depth": 2,
+          "source_repo": "github.com/jshttp/vary",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "ws",
+          "version": "8.21.3",
+          "depth": 2,
+          "source_repo": "github.com/websockets/ws",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST"
+          ],
+          "osv_ids": [
+            "GHSA-37g9-w4hg-h9qr"
+          ]
+        },
+        {
+          "system": "NPM",
+          "name": "mime-db",
+          "version": "1.52.0",
+          "depth": 3,
+          "source_repo": "github.com/jshttp/mime-db",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "NPM",
+          "name": "undici-types",
+          "version": "8.9.0",
+          "depth": 3,
+          "source_repo": "github.com/nodejs/undici",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Token-Permissions",
+            "Vulnerabilities"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "MAVEN",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.23.0",
+      "source_repo": "github.com/fasterxml/jackson-databind",
+      "scorecard_status": "no_scorecard",
+      "scorecard_score": null,
+      "failing_checks": [],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "MAVEN",
+          "name": "com.fasterxml.jackson.core:jackson-annotations",
+          "version": "2.23",
+          "depth": 1,
+          "source_repo": "github.com/fasterxml/jackson-annotations",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.fasterxml.jackson.core:jackson-core",
+          "version": "2.23.0",
+          "depth": 1,
+          "source_repo": "github.com/fasterxml/jackson-core",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "MAVEN",
+      "name": "io.netty:netty-handler",
+      "version": "5.0.0.Alpha2",
+      "source_repo": "github.com/netty/netty",
+      "scorecard_status": "scored",
+      "scorecard_score": 8.1,
+      "failing_checks": [
+        "CII-Best-Practices",
+        "Token-Permissions"
+      ],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-buffer",
+          "version": "5.0.0.Alpha2",
+          "depth": 1,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-codec",
+          "version": "5.0.0.Alpha2",
+          "depth": 1,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-transport",
+          "version": "5.0.0.Alpha2",
+          "depth": 1,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-common",
+          "version": "5.0.0.Alpha2",
+          "depth": 2,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-resolver",
+          "version": "5.0.0.Alpha2",
+          "depth": 2,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "MAVEN",
+      "name": "org.apache.logging.log4j:log4j-core",
+      "version": "3.0.0-beta3",
+      "source_repo": "github.com/apache/logging-log4j2",
+      "scorecard_status": "scored",
+      "scorecard_score": 8.3,
+      "failing_checks": [
+        "CI-Tests",
+        "CII-Best-Practices",
+        "Code-Review",
+        "SAST"
+      ],
+      "osv_ids": [
+        "GHSA-3pxv-7cmr-fjr4",
+        "GHSA-445c-vh5m-36rj",
+        "GHSA-6hg6-v5c8-fphq"
+      ],
+      "dependencies": [
+        {
+          "system": "MAVEN",
+          "name": "biz.aQute.bnd:biz.aQute.bnd.annotation",
+          "version": "7.0.0",
+          "depth": 1,
+          "source_repo": "github.com/bndtools/bnd",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.github.spotbugs:spotbugs-annotations",
+          "version": "4.8.6",
+          "depth": 1,
+          "source_repo": "github.com/spotbugs/spotbugs",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.7,
+          "failing_checks": [
+            "Binary-Artifacts",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.google.errorprone:error_prone_annotations",
+          "version": "2.32.0",
+          "depth": 1,
+          "source_repo": "github.com/google/error-prone",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.logging.log4j:log4j-api",
+          "version": "2.24.1",
+          "depth": 1,
+          "source_repo": "github.com/apache/logging-log4j2",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.3,
+          "failing_checks": [
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST"
+          ],
+          "osv_ids": [
+            "GHSA-qv9r-c865-cp47"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.logging.log4j:log4j-kit",
+          "version": "3.0.0-beta3",
+          "depth": 1,
+          "source_repo": "github.com/apache/logging-log4j2",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.3,
+          "failing_checks": [
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.logging.log4j:log4j-plugins",
+          "version": "3.0.0-beta3",
+          "depth": 1,
+          "source_repo": "github.com/apache/logging-log4j2",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.3,
+          "failing_checks": [
+            "CI-Tests",
+            "CII-Best-Practices",
+            "Code-Review",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.jspecify:jspecify",
+          "version": "1.0.0",
+          "depth": 1,
+          "source_repo": "github.com/jspecify/jspecify",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.6,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.osgi:org.osgi.annotation.bundle",
+          "version": "2.0.0",
+          "depth": 1,
+          "source_repo": "github.com/osgi/osgi",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.8,
+          "failing_checks": [
+            "Binary-Artifacts",
+            "CII-Best-Practices",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.osgi:org.osgi.framework",
+          "version": "1.10.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.osgi:osgi.annotation",
+          "version": "8.1.0",
+          "depth": 1,
+          "source_repo": "github.com/osgi/osgi",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.8,
+          "failing_checks": [
+            "Binary-Artifacts",
+            "CII-Best-Practices",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.google.code.findbugs:jsr305",
+          "version": "3.0.2",
+          "depth": 2,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.osgi:org.osgi.annotation.versioning",
+          "version": "1.1.2",
+          "depth": 2,
+          "source_repo": "github.com/osgi/osgi",
+          "scorecard_status": "scored",
+          "scorecard_score": 6.8,
+          "failing_checks": [
+            "Binary-Artifacts",
+            "CII-Best-Practices",
+            "Maintained",
+            "SAST"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.osgi:org.osgi.resource",
+          "version": "1.0.1",
+          "depth": 2,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.osgi:org.osgi.service.serviceloader",
+          "version": "1.0.0",
+          "depth": 2,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        }
+      ]
+    },
+    {
+      "system": "MAVEN",
+      "name": "org.apache.kafka:kafka-clients",
+      "version": "4.4.0",
+      "source_repo": null,
+      "scorecard_status": "no_repo",
+      "scorecard_score": null,
+      "failing_checks": [],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "MAVEN",
+          "name": "at.yawk.lz4:lz4-java",
+          "version": "1.11.2",
+          "depth": 1,
+          "source_repo": "github.com/yawkat/lz4-java",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": [
+            "GHSA-343h-94h5-c4wr",
+            "GHSA-gm45-99xc-r7wv",
+            "GHSA-mcr4-qmvw-px4g"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.github.luben:zstd-jni",
+          "version": "1.5.7-17",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.slf4j:slf4j-api",
+          "version": "1.7.36",
+          "depth": 1,
+          "source_repo": "github.com/qos-ch/slf4j",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.xerial.snappy:snappy-java",
+          "version": "1.1.10.7",
+          "depth": 1,
+          "source_repo": "github.com/xerial/snappy-java",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.2,
+          "failing_checks": [
+            "Binary-Artifacts",
+            "CII-Best-Practices",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": [
+            "GHSA-gwq9-9ffj-mvrv",
+            "GHSA-q233-g92q-qxp6",
+            "GHSA-xqrx-qh46-34m7"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "MAVEN",
+      "name": "org.apache.spark:spark-core_2.13",
+      "version": "4.3.0",
+      "source_repo": null,
+      "scorecard_status": "no_repo",
+      "scorecard_score": null,
+      "failing_checks": [],
+      "osv_ids": [],
+      "dependencies": [
+        {
+          "system": "MAVEN",
+          "name": "at.yawk.lz4:lz4-java",
+          "version": "1.11.0",
+          "depth": 1,
+          "source_repo": "github.com/yawkat/lz4-java",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.2,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": [
+            "GHSA-343h-94h5-c4wr",
+            "GHSA-4v53-57pg-c464",
+            "GHSA-6cx8-rjf8-pr8g",
+            "GHSA-gm45-99xc-r7wv",
+            "GHSA-mcr4-qmvw-px4g",
+            "GHSA-xx22-p4ch-683r"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.clearspring.analytics:stream",
+          "version": "2.9.8",
+          "depth": 1,
+          "source_repo": "github.com/addthis/stream-lib",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.7,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.esotericsoftware:kryo-shaded",
+          "version": "4.0.3",
+          "depth": 1,
+          "source_repo": "github.com/esotericsoftware/kryo",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.fasterxml.jackson.core:jackson-databind",
+          "version": "2.21.2",
+          "depth": 1,
+          "source_repo": "github.com/fasterxml/jackson-databind",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": [
+            "GHSA-3pjw-73gf-8qr5",
+            "GHSA-5gvw-p9qm-jgwh",
+            "GHSA-5hh8-q8hv-fr38",
+            "GHSA-5jmj-h7xm-6q6v",
+            "GHSA-9fxm-vc8v-hj55",
+            "GHSA-cxp5-3px4-pw24",
+            "GHSA-gx83-3vf8-gh7j",
+            "GHSA-hgj6-7826-r7m5",
+            "GHSA-j3rv-43j4-c7qm",
+            "GHSA-mhm7-754m-9p8w",
+            "GHSA-q4xh-88c3-wmh7",
+            "GHSA-rcqc-6cw3-h962",
+            "GHSA-rmj7-2vxq-3g9f",
+            "GHSA-vvgp-rfg2-7rr6",
+            "GHSA-wjgm-6hv5-3cvf",
+            "GHSA-wv8q-qhhj-9h54"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.fasterxml.jackson.module:jackson-module-scala_2.13",
+          "version": "2.21.2",
+          "depth": 1,
+          "source_repo": "github.com/fasterxml/jackson-module-scala",
+          "scorecard_status": "no_scorecard",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.github.luben:zstd-jni",
+          "version": "1.5.7-7",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.google.code.findbugs:jsr305",
+          "version": "3.0.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.google.guava:guava",
+          "version": "33.6.0-jre",
+          "depth": 1,
+          "source_repo": "github.com/google/guava",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.8,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Code-Review"
+          ],
+          "osv_ids": [
+            "GHSA-xxph-c9ww-hj94"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.ning:compress-lzf",
+          "version": "1.2.0",
+          "depth": 1,
+          "source_repo": "github.com/ning/compress",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.6,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.twitter:chill-java",
+          "version": "0.10.0",
+          "depth": 1,
+          "source_repo": "github.com/twitter/chill",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "com.twitter:chill_2.13",
+          "version": "0.10.0",
+          "depth": 1,
+          "source_repo": "github.com/twitter/chill",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "commons-codec:commons-codec",
+          "version": "1.22.0",
+          "depth": 1,
+          "source_repo": "github.com/apache/commons-codec",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "commons-io:commons-io",
+          "version": "2.22.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.dropwizard.metrics:metrics-core",
+          "version": "4.2.37",
+          "depth": 1,
+          "source_repo": "github.com/dropwizard/metrics",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.dropwizard.metrics:metrics-graphite",
+          "version": "4.2.37",
+          "depth": 1,
+          "source_repo": "github.com/dropwizard/metrics",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.dropwizard.metrics:metrics-jmx",
+          "version": "4.2.37",
+          "depth": 1,
+          "source_repo": "github.com/dropwizard/metrics",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.dropwizard.metrics:metrics-json",
+          "version": "4.2.37",
+          "depth": 1,
+          "source_repo": "github.com/dropwizard/metrics",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.dropwizard.metrics:metrics-jvm",
+          "version": "4.2.37",
+          "depth": 1,
+          "source_repo": "github.com/dropwizard/metrics",
+          "scorecard_status": "scored",
+          "scorecard_score": 7.4,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.jsonwebtoken:jjwt-api",
+          "version": "0.13.0",
+          "depth": 1,
+          "source_repo": "github.com/jwtk/jjwt",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.jsonwebtoken:jjwt-impl",
+          "version": "0.13.0",
+          "depth": 1,
+          "source_repo": "github.com/jwtk/jjwt",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.jsonwebtoken:jjwt-jackson",
+          "version": "0.13.0",
+          "depth": 1,
+          "source_repo": "github.com/jwtk/jjwt",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-all",
+          "version": "4.2.13.Final",
+          "depth": 1,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-transport-native-epoll",
+          "version": "4.2.13.Final",
+          "depth": 1,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": [
+            "GHSA-w573-9ffj-6ff9"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "io.netty:netty-transport-native-kqueue",
+          "version": "4.2.13.Final",
+          "depth": 1,
+          "source_repo": "github.com/netty/netty",
+          "scorecard_status": "scored",
+          "scorecard_score": 8.1,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Token-Permissions"
+          ],
+          "osv_ids": [
+            "GHSA-w573-9ffj-6ff9"
+          ]
+        },
+        {
+          "system": "MAVEN",
+          "name": "jakarta.servlet:jakarta.servlet-api",
+          "version": "6.0.0",
+          "depth": 1,
+          "source_repo": "github.com/eclipse-ee4j/servlet-api",
+          "scorecard_status": "scored",
+          "scorecard_score": 5.5,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "javax.servlet:javax.servlet-api",
+          "version": "4.0.1",
+          "depth": 1,
+          "source_repo": "github.com/javaee/servlet-spec",
+          "scorecard_status": "scored",
+          "scorecard_score": 1.9,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "net.razorvine:pickle",
+          "version": "1.5",
+          "depth": 1,
+          "source_repo": "github.com/irmen/pickle",
+          "scorecard_status": "scored",
+          "scorecard_score": 2.0,
+          "failing_checks": [
+            "Branch-Protection",
+            "CII-Best-Practices",
+            "Code-Review",
+            "Fuzzing",
+            "Maintained",
+            "SAST",
+            "Security-Policy"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "net.sf.py4j:py4j",
+          "version": "0.10.9.9",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.avro:avro",
+          "version": "1.12.1",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.avro:avro-mapred",
+          "version": "1.12.1",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.commons:commons-collections4",
+          "version": "4.5.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.commons:commons-compress",
+          "version": "1.28.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.commons:commons-crypto",
+          "version": "1.1.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.commons:commons-lang3",
+          "version": "3.20.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.commons:commons-math3",
+          "version": "3.6.1",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.commons:commons-text",
+          "version": "1.15.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.curator:curator-recipes",
+          "version": "5.9.0",
+          "depth": 1,
+          "source_repo": "github.com/apache/curator",
+          "scorecard_status": "scored",
+          "scorecard_score": 4.8,
+          "failing_checks": [
+            "CII-Best-Practices",
+            "Fuzzing",
+            "Maintained",
+            "Pinned-Dependencies",
+            "SAST",
+            "Token-Permissions"
+          ],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.hadoop:hadoop-client-api",
+          "version": "3.5.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.hadoop:hadoop-client-runtime",
+          "version": "3.5.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        },
+        {
+          "system": "MAVEN",
+          "name": "org.apache.spark:spark-common-utils_2.13",
+          "version": "4.3.0",
+          "depth": 1,
+          "source_repo": null,
+          "scorecard_status": "no_repo",
+          "scorecard_score": null,
+          "failing_checks": [],
+          "osv_ids": []
+        }
+      ]
+    }
+  ]
+}
