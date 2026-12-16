@@ -1,0 +1,96 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:b8161c2b-29df-5573-886b-109f06ac0c6d",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:pypi/pytest@9.2.0",
+      "name": "pytest",
+      "version": "9.2.0",
+      "purl": "pkg:pypi/pytest@9.2.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/iniconfig@2.3.1",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4.0",
+      "name": "packaging",
+      "version": "26.4.0",
+      "purl": "pkg:pypi/packaging@26.4.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/pytest@9.2.0",
+      "dependsOn": [
+        "pkg:pypi/iniconfig@2.3.1",
+        "pkg:pypi/packaging@26.4.0",
+        "pkg:pypi/pluggy@1.7.0",
+        "pkg:pypi/pygments@2.21.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:20f25737-c546-549c-94fc-038e2eba5ce7",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:npm/supertest@7.3.2",
+      "name": "supertest",
+      "version": "7.3.2",
+      "purl": "pkg:npm/supertest@7.3.2"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cookie-signature@1.2.2",
+      "name": "cookie-signature",
+      "version": "1.2.2",
+      "purl": "pkg:npm/cookie-signature@1.2.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/methods@1.1.2",
+      "name": "methods",
+      "version": "1.1.2",
+      "purl": "pkg:npm/methods@1.1.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/superagent@10.4.2",
+      "name": "superagent",
+      "version": "10.4.2",
+      "purl": "pkg:npm/superagent@10.4.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/component-emitter@1.3.1",
+      "name": "component-emitter",
+      "version": "1.3.1",
+      "purl": "pkg:npm/component-emitter@1.3.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cookiejar@2.1.4",
+      "name": "cookiejar",
+      "version": "2.1.4",
+      "purl": "pkg:npm/cookiejar@2.1.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3",
+      "purl": "pkg:npm/debug@4.4.3",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-safe-stringify@2.1.1",
+      "name": "fast-safe-stringify",
+      "version": "2.1.1",
+      "purl": "pkg:npm/fast-safe-stringify@2.1.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/form-data@4.0.7",
+      "name": "form-data",
+      "version": "4.0.7",
+      "purl": "pkg:npm/form-data@4.0.7",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/formidable@3.5.4",
+      "name": "formidable",
+      "version": "3.5.4",
+      "purl": "pkg:npm/formidable@3.5.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_repo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime@2.6.0",
+      "name": "mime",
+      "version": "2.6.0",
+      "purl": "pkg:npm/mime@2.6.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/qs@6.17.2",
+      "name": "qs",
+      "version": "6.17.2",
+      "purl": "pkg:npm/qs@6.17.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40paralleldrive/cuid2@2.3.1",
+      "name": "@paralleldrive/cuid2",
+      "version": "2.3.1",
+      "purl": "pkg:npm/%40paralleldrive/cuid2@2.3.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/asynckit@0.4.0",
+      "name": "asynckit",
+      "version": "0.4.0",
+      "purl": "pkg:npm/asynckit@0.4.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/combined-stream@1.0.8",
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "purl": "pkg:npm/combined-stream@1.0.8",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/dezalgo@1.0.4",
+      "name": "dezalgo",
+      "version": "1.0.4",
+      "purl": "pkg:npm/dezalgo@1.0.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-define-property@1.0.1",
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "purl": "pkg:npm/es-define-property@1.0.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-set-tostringtag@2.1.0",
+      "name": "es-set-tostringtag",
+      "version": "2.1.0",
+      "purl": "pkg:npm/es-set-tostringtag@2.1.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/hasown@2.0.4",
+      "name": "hasown",
+      "version": "2.0.4",
+      "purl": "pkg:npm/hasown@2.0.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-types@2.1.35",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/once@1.4.0",
+      "name": "once",
+      "version": "1.4.0",
+      "purl": "pkg:npm/once@1.4.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel@1.1.1",
+      "name": "side-channel",
+      "version": "1.1.1",
+      "purl": "pkg:npm/side-channel@1.1.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "3"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40noble/hashes@1.8.2",
+      "name": "@noble/hashes",
+      "version": "1.8.2",
+      "purl": "pkg:npm/%40noble/hashes@1.8.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/asap@2.0.6",
+      "name": "asap",
+      "version": "2.0.6",
+      "purl": "pkg:npm/asap@2.0.6",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/delayed-stream@1.0.0",
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "purl": "pkg:npm/delayed-stream@1.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-errors@1.3.0",
+      "name": "es-errors",
+      "version": "1.3.0",
+      "purl": "pkg:npm/es-errors@1.3.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/function-bind@1.1.2",
+      "name": "function-bind",
+      "version": "1.1.2",
+      "purl": "pkg:npm/function-bind@1.1.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/get-intrinsic@1.3.1",
+      "name": "get-intrinsic",
+      "version": "1.3.1",
+      "purl": "pkg:npm/get-intrinsic@1.3.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/has-tostringtag@1.0.2",
+      "name": "has-tostringtag",
+      "version": "1.0.2",
+      "purl": "pkg:npm/has-tostringtag@1.0.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/mime-db@1.52.0",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/object-inspect@1.14.0",
+      "name": "object-inspect",
+      "version": "1.14.0",
+      "purl": "pkg:npm/object-inspect@1.14.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel-list@1.0.1",
+      "name": "side-channel-list",
+      "version": "1.0.1",
+      "purl": "pkg:npm/side-channel-list@1.0.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel-map@1.0.1",
+      "name": "side-channel-map",
+      "version": "1.0.1",
+      "purl": "pkg:npm/side-channel-map@1.0.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/side-channel-weakmap@1.0.2",
+      "name": "side-channel-weakmap",
+      "version": "1.0.2",
+      "purl": "pkg:npm/side-channel-weakmap@1.0.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/wrappy@1.0.2",
+      "name": "wrappy",
+      "version": "1.0.2",
+      "purl": "pkg:npm/wrappy@1.0.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "4"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/async-function@1.0.0",
+      "name": "async-function",
+      "version": "1.0.0",
+      "purl": "pkg:npm/async-function@1.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "5"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/async-generator-function@1.0.0",
+      "name": "async-generator-function",
+      "version": "1.0.0",
+      "purl": "pkg:npm/async-generator-function@1.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "5"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "purl": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "5"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/call-bound@1.0.4",
+      "name": "call-bound",
+      "version": "1.0.4",
+      "purl": "pkg:npm/call-bound@1.0.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "5"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/es-object-atoms@1.1.2",
+      "name": "es-object-atoms",
+      "version": "1.1.2",
+      "purl": "pkg:npm/es-object-atoms@1.1.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "5"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/supertest@7.3.2",
+      "dependsOn": [
+        "pkg:npm/cookie-signature@1.2.2",
+        "pkg:npm/methods@1.1.2",
+        "pkg:npm/superagent@10.4.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/cookie-signature@1.2.2",
+      "dependsOn": [
+        "pkg:npm/component-emitter@1.3.1",
+        "pkg:npm/cookiejar@2.1.4",
+        "pkg:npm/debug@4.4.3",
+        "pkg:npm/fast-safe-stringify@2.1.1",
+        "pkg:npm/form-data@4.0.7",
+        "pkg:npm/formidable@3.5.4",
+        "pkg:npm/mime@2.6.0",
+        "pkg:npm/qs@6.17.2",
+        "pkg:npm/%40paralleldrive/cuid2@2.3.1",
+        "pkg:npm/asynckit@0.4.0",
+        "pkg:npm/combined-stream@1.0.8",
+        "pkg:npm/dezalgo@1.0.4",
+        "pkg:npm/es-define-property@1.0.1",
+        "pkg:npm/es-set-tostringtag@2.1.0",
+        "pkg:npm/hasown@2.0.4",
+        "pkg:npm/mime-types@2.1.35",
+        "pkg:npm/ms@2.1.3",
+        "pkg:npm/once@1.4.0",
+        "pkg:npm/side-channel@1.1.1",
+        "pkg:npm/%40noble/hashes@1.8.2",
+        "pkg:npm/asap@2.0.6",
+        "pkg:npm/delayed-stream@1.0.0",
+        "pkg:npm/es-errors@1.3.0",
+        "pkg:npm/function-bind@1.1.2",
+        "pkg:npm/get-intrinsic@1.3.1",
+        "pkg:npm/has-tostringtag@1.0.2",
+        "pkg:npm/mime-db@1.52.0",
+        "pkg:npm/object-inspect@1.14.0",
+        "pkg:npm/side-channel-list@1.0.1",
+        "pkg:npm/side-channel-map@1.0.1",
+        "pkg:npm/side-channel-weakmap@1.0.2",
+        "pkg:npm/wrappy@1.0.2",
+        "pkg:npm/async-function@1.0.0",
+        "pkg:npm/async-generator-function@1.0.0",
+        "pkg:npm/call-bind-apply-helpers@1.0.2",
+        "pkg:npm/call-bound@1.0.4",
+        "pkg:npm/es-object-atoms@1.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:npm/methods@1.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/superagent@10.4.2",
+      "dependsOn": []
+    }
+  ]
+}

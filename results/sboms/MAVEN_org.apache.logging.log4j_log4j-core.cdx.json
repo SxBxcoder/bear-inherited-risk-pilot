@@ -1,0 +1,317 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:443bccac-0591-51a2-a86b-30e113269e8c",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@3.0.0-beta3",
+      "name": "org.apache.logging.log4j:log4j-core",
+      "version": "3.0.0-beta3",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@3.0.0-beta3"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/biz.aQute.bnd/biz.aQute.bnd.annotation@7.0.0",
+      "name": "biz.aQute.bnd:biz.aQute.bnd.annotation",
+      "version": "7.0.0",
+      "purl": "pkg:maven/biz.aQute.bnd/biz.aQute.bnd.annotation@7.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_scorecard"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6",
+      "name": "com.github.spotbugs:spotbugs-annotations",
+      "version": "4.8.6",
+      "purl": "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.32.0",
+      "name": "com.google.errorprone:error_prone_annotations",
+      "version": "2.32.0",
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.32.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1",
+      "name": "org.apache.logging.log4j:log4j-api",
+      "version": "2.24.1",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-kit@3.0.0-beta3",
+      "name": "org.apache.logging.log4j:log4j-kit",
+      "version": "3.0.0-beta3",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-kit@3.0.0-beta3",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-plugins@3.0.0-beta3",
+      "name": "org.apache.logging.log4j:log4j-plugins",
+      "version": "3.0.0-beta3",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-plugins@3.0.0-beta3",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jspecify/jspecify@1.0.0",
+      "name": "org.jspecify:jspecify",
+      "version": "1.0.0",
+      "purl": "pkg:maven/org.jspecify/jspecify@1.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/org.osgi.annotation.bundle@2.0.0",
+      "name": "org.osgi:org.osgi.annotation.bundle",
+      "version": "2.0.0",
+      "purl": "pkg:maven/org.osgi/org.osgi.annotation.bundle@2.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/org.osgi.framework@1.10.0",
+      "name": "org.osgi:org.osgi.framework",
+      "version": "1.10.0",
+      "purl": "pkg:maven/org.osgi/org.osgi.framework@1.10.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_repo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/osgi.annotation@8.1.0",
+      "name": "org.osgi:osgi.annotation",
+      "version": "8.1.0",
+      "purl": "pkg:maven/org.osgi/osgi.annotation@8.1.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+      "name": "com.google.code.findbugs:jsr305",
+      "version": "3.0.2",
+      "purl": "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_repo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/org.osgi.annotation.versioning@1.1.2",
+      "name": "org.osgi:org.osgi.annotation.versioning",
+      "version": "1.1.2",
+      "purl": "pkg:maven/org.osgi/org.osgi.annotation.versioning@1.1.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/org.osgi.resource@1.0.1",
+      "name": "org.osgi:org.osgi.resource",
+      "version": "1.0.1",
+      "purl": "pkg:maven/org.osgi/org.osgi.resource@1.0.1",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_repo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.osgi/org.osgi.service.serviceloader@1.0.0",
+      "name": "org.osgi:org.osgi.service.serviceloader",
+      "version": "1.0.0",
+      "purl": "pkg:maven/org.osgi/org.osgi.service.serviceloader@1.0.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_repo"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@3.0.0-beta3",
+      "dependsOn": [
+        "pkg:maven/biz.aQute.bnd/biz.aQute.bnd.annotation@7.0.0",
+        "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6",
+        "pkg:maven/com.google.errorprone/error_prone_annotations@2.32.0",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1",
+        "pkg:maven/org.apache.logging.log4j/log4j-kit@3.0.0-beta3",
+        "pkg:maven/org.apache.logging.log4j/log4j-plugins@3.0.0-beta3",
+        "pkg:maven/org.jspecify/jspecify@1.0.0",
+        "pkg:maven/org.osgi/org.osgi.annotation.bundle@2.0.0",
+        "pkg:maven/org.osgi/org.osgi.framework@1.10.0",
+        "pkg:maven/org.osgi/osgi.annotation@8.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/biz.aQute.bnd/biz.aQute.bnd.annotation@7.0.0",
+      "dependsOn": [
+        "pkg:maven/com.google.code.findbugs/jsr305@3.0.2",
+        "pkg:maven/org.osgi/org.osgi.annotation.versioning@1.1.2",
+        "pkg:maven/org.osgi/org.osgi.resource@1.0.1",
+        "pkg:maven/org.osgi/org.osgi.service.serviceloader@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.github.spotbugs/spotbugs-annotations@4.8.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.google.errorprone/error_prone_annotations@2.32.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.24.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-kit@3.0.0-beta3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-plugins@3.0.0-beta3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jspecify/jspecify@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.osgi/org.osgi.annotation.bundle@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.osgi/org.osgi.framework@1.10.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.osgi/osgi.annotation@8.1.0",
+      "dependsOn": []
+    }
+  ]
+}

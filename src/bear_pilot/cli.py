@@ -10,37 +10,57 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .analyzer import RootAnalysis, analyze_root_package, summarize_study
+from .charts import render_ecosystem_svg
 from .clients import SecurityDataClient
+from .sbom import export_cyclonedx_sbom
 
 DEFAULT_SAMPLE: list[tuple[str, str]] = [
-    # PyPI
+    # PyPI (9)
     ("PYPI", "requests"),
     ("PYPI", "flask"),
     ("PYPI", "pytest"),
     ("PYPI", "aiohttp"),
     ("PYPI", "celery"),
-    # npm
+    ("PYPI", "pydantic"),
+    ("PYPI", "httpx"),
+    ("PYPI", "rich"),
+    ("PYPI", "pandas"),
+    # npm (9)
     ("NPM", "express"),
     ("NPM", "mocha"),
     ("NPM", "nodemon"),
     ("NPM", "supertest"),
     ("NPM", "socket.io"),
-    # Maven (Java)
+    ("NPM", "axios"),
+    ("NPM", "eslint"),
+    ("NPM", "webpack"),
+    ("NPM", "yargs"),
+    # Maven (9)
     ("MAVEN", "com.fasterxml.jackson.core:jackson-databind"),
     ("MAVEN", "io.netty:netty-handler"),
     ("MAVEN", "org.apache.logging.log4j:log4j-core"),
     ("MAVEN", "org.apache.kafka:kafka-clients"),
     ("MAVEN", "org.apache.spark:spark-core_2.13"),
+    ("MAVEN", "com.google.guava:guava"),
+    ("MAVEN", "org.apache.httpcomponents.client5:httpclient5"),
+    ("MAVEN", "com.squareup.okhttp3:okhttp"),
+    ("MAVEN", "io.dropwizard.metrics:metrics-core"),
 ]
 
 
 def render_report(roots: list[RootAnalysis], summary: dict) -> str:
+    eco_counts = ", ".join(
+        f"**{eco} ({data['roots_analyzed']})**"
+        for eco, data in summary["ecosystems"].items()
+    )
     lines: list[str] = [
         "# Multi-Ecosystem Inherited Supply Chain Risk Pilot (PyPI, npm, Maven)",
         "",
         f"Generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}",
         "",
-        "Sample: 15 widely used open-source packages across **PyPI (5)**, **npm (5)**, and **Maven (5)**, queried live against `deps.dev` v3, OpenSSF Scorecard REST API, and OSV batch API.",
+        f"Sample: {len(roots)} widely used open-source packages across {eco_counts}, queried live against `deps.dev` v3, OpenSSF Scorecard REST API, and OSV batch API, with CycloneDX 1.6 SBOM exports under `results/sboms/`.",
+        "",
+        "![Ecosystem Coverage and Weak Dependency Summary](results/ecosystem_risk_summary.svg)",
         "",
         "## 1. Per-Ecosystem Summary",
         "",
@@ -156,6 +176,17 @@ def main() -> None:
     summary = summarize_study(roots)
     results_dir = args.out_dir / "results"
     results_dir.mkdir(parents=True, exist_ok=True)
+    sboms_dir = results_dir / "sboms"
+    sboms_dir.mkdir(parents=True, exist_ok=True)
+    for r in roots:
+        safe_name = f"{r.system}_{r.name.replace('/', '_').replace(':', '_')}.cdx.json"
+        (sboms_dir / safe_name).write_text(
+            json.dumps(export_cyclonedx_sbom(r), indent=2),
+            encoding="utf-8",
+        )
+    (results_dir / "ecosystem_risk_summary.svg").write_text(
+        render_ecosystem_svg(summary), encoding="utf-8"
+    )
     (results_dir / "study_results.json").write_text(
         json.dumps(
             {"summary": summary, "roots": [asdict(r) for r in roots]},
@@ -166,7 +197,7 @@ def main() -> None:
     (args.out_dir / "REPORT.md").write_text(
         render_report(roots, summary), encoding="utf-8"
     )
-    print(f"Wrote {args.out_dir / 'REPORT.md'} and {results_dir / 'study_results.json'}")
+    print(f"Wrote {args.out_dir / 'REPORT.md'}, {results_dir / 'study_results.json'}, SVG chart, and {len(roots)} CycloneDX 1.6 SBOMs")
 
 
 if __name__ == "__main__":

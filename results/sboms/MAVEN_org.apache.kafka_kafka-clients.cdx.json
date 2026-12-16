@@ -1,0 +1,96 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:204dd09e-5e9a-56c0-b4a6-abcfde394f92",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:maven/org.apache.kafka/kafka-clients@4.4.0",
+      "name": "org.apache.kafka:kafka-clients",
+      "version": "4.4.0",
+      "purl": "pkg:maven/org.apache.kafka/kafka-clients@4.4.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/at.yawk.lz4/lz4-java@1.11.2",
+      "name": "at.yawk.lz4:lz4-java",
+      "version": "1.11.2",
+      "purl": "pkg:maven/at.yawk.lz4/lz4-java@1.11.2",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.github.luben/zstd-jni@1.5.7-17",
+      "name": "com.github.luben:zstd-jni",
+      "version": "1.5.7-17",
+      "purl": "pkg:maven/com.github.luben/zstd-jni@1.5.7-17",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "no_repo"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.36",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.7",
+      "name": "org.xerial.snappy:snappy-java",
+      "version": "1.1.10.7",
+      "purl": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.7",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/org.apache.kafka/kafka-clients@4.4.0",
+      "dependsOn": [
+        "pkg:maven/at.yawk.lz4/lz4-java@1.11.2",
+        "pkg:maven/com.github.luben/zstd-jni@1.5.7-17",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+        "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.7"
+      ]
+    }
+  ]
+}
