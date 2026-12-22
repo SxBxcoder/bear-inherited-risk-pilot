@@ -1,28 +1,96 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:5adeace0-c840-5b1a-a5bb-ce17310dd34f",
+  "serialNumber": "urn:uuid:2b1e3d8a-f38f-5131-8d6a-4654846dba4f",
   "version": 1,
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:pypi/httpx@1.0.0.dev6",
+      "bom-ref": "pkg:pypi/httpx@0.29.0",
       "name": "httpx",
-      "version": "1.0.0.dev6",
-      "purl": "pkg:pypi/httpx@1.0.0.dev6"
+      "version": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0"
     }
   },
   "components": [
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/truststore@0.10.5",
-      "name": "truststore",
-      "version": "0.10.5",
-      "purl": "pkg:pypi/truststore@0.10.5",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
       "properties": [
         {
           "name": "bear:depth",
           "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.22.0",
+      "name": "idna",
+      "version": "3.22.0",
+      "purl": "pkg:pypi/idna@3.22.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "2"
         },
         {
           "name": "bear:scorecard_status",
@@ -39,7 +107,7 @@
       "properties": [
         {
           "name": "bear:depth",
-          "value": "1"
+          "value": "2"
         },
         {
           "name": "bear:scorecard_status",
@@ -50,11 +118,32 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:pypi/httpx@1.0.0.dev6",
+      "ref": "pkg:pypi/httpx@0.29.0",
       "dependsOn": [
-        "pkg:pypi/truststore@0.10.5",
+        "pkg:pypi/anyio@4.16.0",
+        "pkg:pypi/certifi@2026.11.20",
+        "pkg:pypi/httpcore@1.0.9",
+        "pkg:pypi/idna@3.22.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.16.0",
+      "dependsOn": [
+        "pkg:pypi/h11@0.16.0",
         "pkg:pypi/typing-extensions@4.16.0"
       ]
+    },
+    {
+      "ref": "pkg:pypi/certifi@2026.11.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/httpcore@1.0.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.22.0",
+      "dependsOn": []
     }
   ]
 }

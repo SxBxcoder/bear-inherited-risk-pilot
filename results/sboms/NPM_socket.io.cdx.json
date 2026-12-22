@@ -145,7 +145,7 @@
         },
         {
           "name": "bear:scorecard_status",
-          "value": "no_scorecard"
+          "value": "scored"
         }
       ]
     },
@@ -162,7 +162,7 @@
         },
         {
           "name": "bear:scorecard_status",
-          "value": "no_scorecard"
+          "value": "scored"
         }
       ]
     },
@@ -179,7 +179,7 @@
         },
         {
           "name": "bear:scorecard_status",
-          "value": "no_scorecard"
+          "value": "scored"
         }
       ]
     },

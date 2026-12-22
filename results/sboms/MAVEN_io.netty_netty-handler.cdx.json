@@ -1,126 +1,21 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:97b72be7-b86f-5c16-a01c-8e463d1ecc49",
+  "serialNumber": "urn:uuid:13ed7f6f-1341-54e9-9783-174e12a40475",
   "version": 1,
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:maven/io.netty/netty-handler@5.0.0.Alpha2",
+      "bom-ref": "pkg:maven/io.netty/netty-handler@4.2.22.Final",
       "name": "io.netty:netty-handler",
-      "version": "5.0.0.Alpha2",
-      "purl": "pkg:maven/io.netty/netty-handler@5.0.0.Alpha2"
+      "version": "4.2.22.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.2.22.Final"
     }
   },
-  "components": [
-    {
-      "type": "library",
-      "bom-ref": "pkg:maven/io.netty/netty-buffer@5.0.0.Alpha2",
-      "name": "io.netty:netty-buffer",
-      "version": "5.0.0.Alpha2",
-      "purl": "pkg:maven/io.netty/netty-buffer@5.0.0.Alpha2",
-      "properties": [
-        {
-          "name": "bear:depth",
-          "value": "1"
-        },
-        {
-          "name": "bear:scorecard_status",
-          "value": "scored"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:maven/io.netty/netty-codec@5.0.0.Alpha2",
-      "name": "io.netty:netty-codec",
-      "version": "5.0.0.Alpha2",
-      "purl": "pkg:maven/io.netty/netty-codec@5.0.0.Alpha2",
-      "properties": [
-        {
-          "name": "bear:depth",
-          "value": "1"
-        },
-        {
-          "name": "bear:scorecard_status",
-          "value": "scored"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:maven/io.netty/netty-transport@5.0.0.Alpha2",
-      "name": "io.netty:netty-transport",
-      "version": "5.0.0.Alpha2",
-      "purl": "pkg:maven/io.netty/netty-transport@5.0.0.Alpha2",
-      "properties": [
-        {
-          "name": "bear:depth",
-          "value": "1"
-        },
-        {
-          "name": "bear:scorecard_status",
-          "value": "scored"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:maven/io.netty/netty-common@5.0.0.Alpha2",
-      "name": "io.netty:netty-common",
-      "version": "5.0.0.Alpha2",
-      "purl": "pkg:maven/io.netty/netty-common@5.0.0.Alpha2",
-      "properties": [
-        {
-          "name": "bear:depth",
-          "value": "2"
-        },
-        {
-          "name": "bear:scorecard_status",
-          "value": "scored"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:maven/io.netty/netty-resolver@5.0.0.Alpha2",
-      "name": "io.netty:netty-resolver",
-      "version": "5.0.0.Alpha2",
-      "purl": "pkg:maven/io.netty/netty-resolver@5.0.0.Alpha2",
-      "properties": [
-        {
-          "name": "bear:depth",
-          "value": "2"
-        },
-        {
-          "name": "bear:scorecard_status",
-          "value": "scored"
-        }
-      ]
-    }
-  ],
+  "components": [],
   "dependencies": [
     {
-      "ref": "pkg:maven/io.netty/netty-handler@5.0.0.Alpha2",
-      "dependsOn": [
-        "pkg:maven/io.netty/netty-buffer@5.0.0.Alpha2",
-        "pkg:maven/io.netty/netty-codec@5.0.0.Alpha2",
-        "pkg:maven/io.netty/netty-transport@5.0.0.Alpha2"
-      ]
-    },
-    {
-      "ref": "pkg:maven/io.netty/netty-buffer@5.0.0.Alpha2",
-      "dependsOn": [
-        "pkg:maven/io.netty/netty-common@5.0.0.Alpha2",
-        "pkg:maven/io.netty/netty-resolver@5.0.0.Alpha2"
-      ]
-    },
-    {
-      "ref": "pkg:maven/io.netty/netty-codec@5.0.0.Alpha2",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:maven/io.netty/netty-transport@5.0.0.Alpha2",
+      "ref": "pkg:maven/io.netty/netty-handler@4.2.22.Final",
       "dependsOn": []
     }
   ]
