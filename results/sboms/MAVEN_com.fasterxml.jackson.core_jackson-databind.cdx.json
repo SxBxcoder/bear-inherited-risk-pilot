@@ -1,22 +1,60 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:0d71b03a-75c3-52b9-bfd6-24733170b6c6",
+  "serialNumber": "urn:uuid:fb94382f-f8e3-5ef1-bfda-20354459f4fa",
   "version": 1,
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.1",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.0",
       "name": "com.fasterxml.jackson.core:jackson-databind",
-      "version": "2.23.1",
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.1"
+      "version": "2.23.0",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.0"
     }
   },
-  "components": [],
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.23",
+      "name": "com.fasterxml.jackson.core:jackson-annotations",
+      "version": "2.23",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.23",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.23.0",
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.23.0",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.23.0",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    }
+  ],
   "dependencies": [
     {
-      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.1",
-      "dependsOn": []
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.0",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.23",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.23.0"
+      ]
     }
   ]
 }

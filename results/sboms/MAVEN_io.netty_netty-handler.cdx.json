@@ -1,22 +1,132 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:13ed7f6f-1341-54e9-9783-174e12a40475",
+  "serialNumber": "urn:uuid:b5fae534-9e8c-5355-851c-686818f2fc56",
   "version": 1,
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:maven/io.netty/netty-handler@4.2.22.Final",
+      "bom-ref": "pkg:maven/io.netty/netty-handler@4.2.20.Final",
       "name": "io.netty:netty-handler",
-      "version": "4.2.22.Final",
-      "purl": "pkg:maven/io.netty/netty-handler@4.2.22.Final"
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.2.20.Final"
     }
   },
-  "components": [],
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-buffer@4.2.20.Final",
+      "name": "io.netty:netty-buffer",
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-buffer@4.2.20.Final",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-base@4.2.20.Final",
+      "name": "io.netty:netty-codec-base",
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-base@4.2.20.Final",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-common@4.2.20.Final",
+      "name": "io.netty:netty-common",
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-common@4.2.20.Final",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-resolver@4.2.20.Final",
+      "name": "io.netty:netty-resolver",
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-resolver@4.2.20.Final",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-transport@4.2.20.Final",
+      "name": "io.netty:netty-transport",
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-transport@4.2.20.Final",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.20.Final",
+      "name": "io.netty:netty-transport-native-unix-common",
+      "version": "4.2.20.Final",
+      "purl": "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.20.Final",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    }
+  ],
   "dependencies": [
     {
-      "ref": "pkg:maven/io.netty/netty-handler@4.2.22.Final",
-      "dependsOn": []
+      "ref": "pkg:maven/io.netty/netty-handler@4.2.20.Final",
+      "dependsOn": [
+        "pkg:maven/io.netty/netty-buffer@4.2.20.Final",
+        "pkg:maven/io.netty/netty-codec-base@4.2.20.Final",
+        "pkg:maven/io.netty/netty-common@4.2.20.Final",
+        "pkg:maven/io.netty/netty-resolver@4.2.20.Final",
+        "pkg:maven/io.netty/netty-transport@4.2.20.Final",
+        "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.20.Final"
+      ]
     }
   ]
 }

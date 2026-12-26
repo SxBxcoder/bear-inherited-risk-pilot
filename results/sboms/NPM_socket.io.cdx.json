@@ -298,7 +298,7 @@
         },
         {
           "name": "bear:scorecard_status",
-          "value": "scored"
+          "value": "no_scorecard"
         }
       ]
     },

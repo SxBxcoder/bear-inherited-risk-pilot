@@ -1,22 +1,78 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:b391dd55-fb33-589a-837c-05d08f73e0e4",
+  "serialNumber": "urn:uuid:453c612a-7c92-55ea-b31a-a344f4924b89",
   "version": 1,
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.7",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.6.5",
       "name": "org.apache.httpcomponents.client5:httpclient5",
-      "version": "5.7",
-      "purl": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.7"
+      "version": "5.6.5",
+      "purl": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.6.5"
     }
   },
-  "components": [],
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents.core5/httpcore5@5.4.4",
+      "name": "org.apache.httpcomponents.core5:httpcore5",
+      "version": "5.4.4",
+      "purl": "pkg:maven/org.apache.httpcomponents.core5/httpcore5@5.4.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.httpcomponents.core5/httpcore5-h2@5.4.4",
+      "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+      "version": "5.4.4",
+      "purl": "pkg:maven/org.apache.httpcomponents.core5/httpcore5-h2@5.4.4",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.36",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@1.7.36",
+      "properties": [
+        {
+          "name": "bear:depth",
+          "value": "1"
+        },
+        {
+          "name": "bear:scorecard_status",
+          "value": "scored"
+        }
+      ]
+    }
+  ],
   "dependencies": [
     {
-      "ref": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.7",
-      "dependsOn": []
+      "ref": "pkg:maven/org.apache.httpcomponents.client5/httpclient5@5.6.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.httpcomponents.core5/httpcore5@5.4.4",
+        "pkg:maven/org.apache.httpcomponents.core5/httpcore5-h2@5.4.4",
+        "pkg:maven/org.slf4j/slf4j-api@1.7.36"
+      ]
     }
   ]
 }
